@@ -5,22 +5,22 @@
 class Kdeps < Formula
   desc "Kdeps is a framework for creating dockerized AI Agent APIs"
   homepage "https://kdeps.com"
-  version "3.22.0"
+  version "3.23.0"
 
   depends_on "git"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kdeps/kdeps/releases/download/v3.22.0/kdeps_Darwin_x86_64.tar.gz"
-      sha256 "eecf1e9edf9b7baa3ee97ac4663797150698e2de7f8a02083a7e3255caf9f3ec"
+      url "https://github.com/kdeps/kdeps/releases/download/v3.23.0/kdeps_Darwin_x86_64.tar.gz"
+      sha256 "9b0557df392d311edc16557828887d94a906f8c11289c38ec6dc8574527e0846"
 
       define_method(:install) do
         bin.install "kdeps"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kdeps/kdeps/releases/download/v3.22.0/kdeps_Darwin_arm64.tar.gz"
-      sha256 "3283f0bd3ce90ea1d7dfeddd5f579b099757316eb3aa6445d5ed6b7bf1741eb1"
+      url "https://github.com/kdeps/kdeps/releases/download/v3.23.0/kdeps_Darwin_arm64.tar.gz"
+      sha256 "243ca34f22915c624773363b59018787a9fcbd5f38cf867b068e302cfd164ba7"
 
       define_method(:install) do
         bin.install "kdeps"
@@ -30,15 +30,15 @@ class Kdeps < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kdeps/kdeps/releases/download/v3.22.0/kdeps_Linux_x86_64.tar.gz"
-      sha256 "4bfcb13ac3d5a65776006ecc5af346663da16e40d5af571cc5c4e5ae15d1e3fd"
+      url "https://github.com/kdeps/kdeps/releases/download/v3.23.0/kdeps_Linux_x86_64.tar.gz"
+      sha256 "c65272292d6341a4a45abc7d0720555ae3b8fa2e56a90d2c91dcd776721adf8f"
       define_method(:install) do
         bin.install "kdeps"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kdeps/kdeps/releases/download/v3.22.0/kdeps_Linux_arm64.tar.gz"
-      sha256 "04242e1b3f32bf206ddf80718bb7ff374299d80466b036496b8a7e4872c3b1f4"
+      url "https://github.com/kdeps/kdeps/releases/download/v3.23.0/kdeps_Linux_arm64.tar.gz"
+      sha256 "cb7ffe9023785d2369b15c76b97c5c1043b48a01d69ce5f778e3cdb86dcffcaa"
       define_method(:install) do
         bin.install "kdeps"
       end
