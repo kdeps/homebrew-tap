@@ -5,22 +5,22 @@
 class Kdeps < Formula
   desc "Kdeps is a framework for creating dockerized AI Agent APIs"
   homepage "https://kdeps.com"
-  version "3.34.0"
+  version "3.34.0-nightly202612210851"
 
   depends_on "git"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kdeps/kdeps/releases/download/v3.34.0/kdeps_Darwin_x86_64.tar.gz"
-      sha256 "93708c1c4db24a4e53be15c858f4dcf5b40a76eb4302dad018f676ff68e6e43e"
+      url "https://github.com/kdeps/kdeps/releases/download/v3.34.0-nightly202612210851/kdeps_Darwin_x86_64.tar.gz"
+      sha256 "923c8e99646a79776487b2150dddcbc2f995475317949cb1a0c66bb899d5bf16"
 
       define_method(:install) do
         bin.install "kdeps"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kdeps/kdeps/releases/download/v3.34.0/kdeps_Darwin_arm64.tar.gz"
-      sha256 "4e53244db7a11ea55554b08817fff4def475bf0c1a328f875bb94fc321bde22a"
+      url "https://github.com/kdeps/kdeps/releases/download/v3.34.0-nightly202612210851/kdeps_Darwin_arm64.tar.gz"
+      sha256 "4f7aeecb1bcc84321e7f4136f0b255bc636683403dc049e462bb601bb2f79fc3"
 
       define_method(:install) do
         bin.install "kdeps"
@@ -30,15 +30,15 @@ class Kdeps < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kdeps/kdeps/releases/download/v3.34.0/kdeps_Linux_x86_64.tar.gz"
-      sha256 "bb81f39a9f27d0aa77b9a68d4296e4dc1f180c4d56e60bb109e986c781fc1cfe"
+      url "https://github.com/kdeps/kdeps/releases/download/v3.34.0-nightly202612210851/kdeps_Linux_x86_64.tar.gz"
+      sha256 "d3f72027ee3b54febd17e914f0a10d306752ed31a2acbaf842c5d06ba617bfc3"
       define_method(:install) do
         bin.install "kdeps"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kdeps/kdeps/releases/download/v3.34.0/kdeps_Linux_arm64.tar.gz"
-      sha256 "a7ce22dd879f966fde9cb2c3f52865d89363528500e15daffafd41a5dbbb244b"
+      url "https://github.com/kdeps/kdeps/releases/download/v3.34.0-nightly202612210851/kdeps_Linux_arm64.tar.gz"
+      sha256 "bf132811f6bf9275cf6170abdf2cb8bb710f9a5126da8034d8eb0c4503ee5e1e"
       define_method(:install) do
         bin.install "kdeps"
       end
